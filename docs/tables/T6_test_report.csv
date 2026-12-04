@@ -1,0 +1,4 @@
+Class,Precision,Recall,F1,Support
+Stayed,0.882,0.787,0.832,1035
+Churned,0.546,0.709,0.617,374
+macro avg,0.714,0.748,0.725,1409

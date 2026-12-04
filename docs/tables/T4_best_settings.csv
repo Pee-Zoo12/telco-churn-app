@@ -1,0 +1,5 @@
+Model,Search ranges,Random draws,Chosen values
+Decision Tree,max_depth: 2 to 10; min_samples_leaf: 1 to 100,40,"{'max_depth': 6, 'min_samples_leaf': 51}"
+Logistic Regression,C: 0.01 to 10 (log scale),40,{'C': 1.5703}
+Random Forest,"n_estimators: 100 to 400; max_depth: 3 to 12; min_samples_leaf: 1 to 50; max_features: ['sqrt', 0.5, None]",30,"{'max_depth': 6, 'max_features': 'sqrt', 'min_samples_leaf': 14, 'n_estimators': 341}"
+Gradient Boosting,"n_estimators: 50 to 300; learning_rate: 0.01 to 0.2 (log scale); max_depth: 1 to 4; min_samples_leaf: 1 to 50; subsample: [0.7, 0.85, 1.0]",30,"{'learning_rate': 0.1008, 'max_depth': 1, 'min_samples_leaf': 42, 'n_estimators': 280, 'subsample': 0.85}"

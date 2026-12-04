@@ -1,0 +1,4 @@
+Method,ROC-AUC,Macro F1,Churn recall,Churn precision,Average predicted churn,Actual churn
+None (threshold 0.50),0.842,0.725,0.525,0.652,0.265,0.265
+Class weights (threshold 0.50),0.842,0.715,0.792,0.512,0.417,0.265
+Moved threshold (0.35),0.842,0.736,0.71,0.566,0.265,0.265
