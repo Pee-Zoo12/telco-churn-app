@@ -13,3 +13,21 @@ Prompt used:
 Follow-up answers: confirmed role as Jai; approved downloading the dataset.
 
 What I checked or changed myself: [fill in]
+
+## Mio's part (documentation, video and submission)
+
+Tool: Claude (Anthropic), December 5-6, 2026.
+
+Used for: explaining my tasks from the project plan, guiding me in using
+GitHub, and drafting my video script (parts 1 and 6) and the report's
+Introduction and Conclusion and Recommendations.
+
+Prompts used:
+> "i am mio, what will i do where i will start"
+> "how yo pull at github"
+> "WHAT will do here"
+> "next"
+
+I also shared the project plan, the repository link and screenshots.
+
+What I checked or changed myself: [fill in]
