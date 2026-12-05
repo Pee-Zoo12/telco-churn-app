@@ -11,7 +11,7 @@ Prompt used:
 
 Follow-up answers: confirmed role as Jai; approved downloading the dataset.
 
-What I checked or changed myself: [fill in]
+What I checked or changed myself:_____________
 
 ## Mio's part (documentation, video and submission)
 
@@ -29,4 +29,4 @@ Prompts used:
 
 I also shared the project plan, the repository link and screenshots.
 
-What I checked or changed myself: [fill in]
+What I checked or changed myself: ____________
