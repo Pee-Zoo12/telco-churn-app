@@ -1,0 +1,47 @@
+{
+  "model_name": "Logistic Regression",
+  "threshold": 0.35,
+  "bands": {
+    "medium_from": 0.35,
+    "high_from": 0.6
+  },
+  "fields": [
+    "tenure",
+    "Contract",
+    "InternetService",
+    "OnlineSecurity",
+    "TechSupport",
+    "PaymentMethod",
+    "PaperlessBilling"
+  ],
+  "test_metrics": {
+    "ROC-AUC": 0.836,
+    "Macro F1": 0.725,
+    "Churn recall": 0.709,
+    "Churn precision": 0.546,
+    "Accuracy": 0.767
+  },
+  "library_versions": {
+    "python": "3.13.18",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "joblib": "1.6.0"
+  },
+  "feature_means": [
+    -8.315834511746824e-17,
+    0.5505857294994675,
+    0.20820021299254526,
+    0.24121405750798722,
+    0.3438054668086617,
+    0.44071707490237844,
+    0.2154774582889599,
+    0.2880724174653887,
+    0.2926872559460419,
+    0.2208022719204828,
+    0.21529996450124245,
+    0.33564075257365994,
+    0.22825701100461485,
+    0.5912318068867589
+  ]
+}

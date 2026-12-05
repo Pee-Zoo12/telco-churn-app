@@ -1,0 +1,4 @@
+Feature set,Fields,ROC-AUC mean,Macro F1 mean,Churn recall mean,Churn precision mean,ROC-AUC std
+All fields,19,0.846,0.739,0.713,0.57,0.014
+Seven fields,7,0.842,0.736,0.71,0.566,0.013
+Seven fields + tenure groups,8,0.845,0.74,0.718,0.571,0.013

@@ -1,0 +1,2 @@
+ROC-AUC,Macro F1,Churn recall,Churn precision,Accuracy
+0.836,0.725,0.709,0.546,0.767
