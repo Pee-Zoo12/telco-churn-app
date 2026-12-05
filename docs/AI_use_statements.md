@@ -1,5 +1,4 @@
-# AI Use Statement (draft for Jai's part - edit so it is accurate)
-
+# AI Use Statement (draft for Jai's part - FOR EDITS PA)
 Tool: Claude (Anthropic), December 4, 2026.
 
 Used for: reading the three project handouts and drafting the training code, notebook,
